@@ -1,37 +1,49 @@
 # Pranav Shastri
 
-**VP of Technology at MPS Interactive | Independent Tech Consultant**
+**VP of Technology at MPS Interactive**
 
-I build learning platforms and voice applications on AWS and Azure and lead the teams that scale them for Fortune 500 clients.
+I build learning platforms and lead engineering teams. My work spans course delivery, learning analytics and the infrastructure behind them.
 
-I have 15 years of experience in product engineering and technical leadership. Currently leading a 40+ person cross-functional technology team driving $1M+ in annual project value. Previously built and scaled platforms supporting 2,000+ professionals annually across 50+ parallel programs at MThree (Wiley Edge) for clients including Morgan Stanley, Bank of America, State Street, HSBC, and Standard Chartered.
+I have 15 years of experience in product engineering and technical leadership. Currently leading a 40-person cross-functional team driving $1M+ in annual project value at MPS Interactive. Previously built and scaled platforms supporting 2,000+ professionals annually across 50+ parallel programs at MThree (Wiley Edge) for Morgan Stanley, Bank of America, State Street, HSBC, JP Morgan, and Standard Chartered.
 
 ---
 
-### What I'm building
+## Open-source projects
 
-- Voice applications for interviews and training
-- Dashboards for learner progress and engagement
-- Course authoring and delivery with SCORM and xAPI
-- Deployment automation and monitoring with GitHub Actions, Prometheus and Grafana
+### Learning platforms
 
-### 🛠️ Tech Stack
+| Project | What it does |
+|---|---|
+| [SCORM content validator](https://github.com/shastripranav/scorm-content-validator) | Checks SCORM 1.2 and 2004 packages before upload and fixes common issues. |
+| [xAPI Python client](https://github.com/shastripranav/xapi-python-client) | Sends and queries learning records from synchronous and asynchronous Python applications. |
+| [Learning server](https://github.com/shastripranav/mcp-learning-server) | Connects course catalogs, SCORM packages and xAPI records. |
+| [Learning analytics dashboard](https://github.com/shastripranav/xapi-learning-dashboard) | Shows completion, engagement and skill data. |
+| [Adaptive learning engine](https://github.com/shastripranav/adaptive-learning-engine) | Recommends courses using learner activity and course content. |
+| [GitHub autograder](https://github.com/shastripranav/github-autograder-action) | Grades programming assignments on correctness, quality, coverage and performance. |
 
-**Development:**
-`Python` `TypeScript` `React` `Node.js` `Java` `Spring Boot` `MERN` `MEAN` `Solidity`
+### Services and infrastructure
 
-**Cloud & DevOps:**
-`AWS` `Azure` `Docker` `GitHub Actions` `Prometheus` `Grafana` `CI/CD`
+My [enterprise routing project](https://github.com/shastripranav/enterprise-agent-orchestrator) directs business questions to finance, operations and planning specialists. I also work on speech interfaces, API cost analysis and service monitoring with Prometheus and Grafana.
 
-**Blockchain:**
+---
+
+## 🛠️ Tech Stack
+
+**Development**
+`Python` `TypeScript` `React` `Node.js` `Java` `Spring Boot` `FastAPI` `MERN` `MEAN` `Solidity`
+
+**Cloud & DevOps**
+`AWS` `Azure` `Docker` `GitHub Actions` `Jenkins` `Prometheus` `Grafana` `CI/CD`
+
+**Data & Standards**
+`PostgreSQL` `MongoDB` `MySQL` `Tableau` `Power BI` `D3.js` `Recharts` `SCORM` `xAPI` `cmi5`
+
+**Blockchain**
 `Ethereum` `Solidity` `Hyperledger Fabric` `Smart Contracts`
 
-**Data & Visualization:**
-`Tableau` `Power BI` `D3.js` `SCORM` `xAPI`
-
 ---
 
-### 🏢 Career Snapshot
+## 🏢 Career Snapshot
 
 | Role | Organization | Period |
 |------|-------------|--------|
@@ -43,23 +55,27 @@ I have 15 years of experience in product engineering and technical leadership. C
 
 ---
 
-### 📚 Publications
+## 📚 Publications
 
 - 📘 *Introduction to Advanced Computers* — Sheth Publishers (ISBN: 978-93-5149-798-1)
 - 📗 *Programming in AJAX for Complete Beginners* (ISBN: 978-81-964712-4-8)
 
-### 🏅 Certifications
+## 🏅 Certifications
 
-`Career Essentials in Software Development – Microsoft` · `Career Essentials in Data Analysis – Microsoft` · `Career Essentials in Project Management – Microsoft` · `Foundations of Project Management – Google` · `BTA Certified Blockchain Developer – Ethereum`
+`Career Essentials in Software Development — Microsoft` · `Career Essentials in Data Analysis — Microsoft` · `Career Essentials in Project Management — Microsoft` · `Foundations of Project Management — Google` · `BTA Certified Blockchain Developer — Ethereum`
 
-### 🏆 Recognition
+## 🏆 Recognition
 
 - **Top Contributor** — MThree India All Hands Conference, 2023
 - **Star Faculty & Above and Beyond Call of Duty** — BSE Institute, 2018–2020
 
 ---
 
-### 📫 Connect
+## 📫 Reach Me
+
+**For collaboration, consulting, or conversation about enterprise learning platforms:**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shastripranav)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ShastriPranav@gmail.com)
+
+**For issues or contributions on any repo above:** open an issue or PR directly on the repository — I respond within 48 hours.
