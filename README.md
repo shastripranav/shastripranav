@@ -1,81 +1,27 @@
-# Pranav Shastri
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg"><img src="assets/banner-light.svg" width="100%" alt="Pranav Shastri, VP of Technology. I judge an AI assistant by the questions it refuses. Drawing: in a 3D room, a student talks with a simulated patient; two posters show a Latin and an Arabic letter."></picture>
 
-**VP of Technology at MPS Interactive**
+I am **VP of Technology** at Liberate Global (MPS Interactive Systems), a digital learning company. I work on AI agents, localisation, and 3D training prototypes with voice and avatars. You can reach me on [LinkedIn](https://linkedin.com/in/shastripranav).
 
-I build learning platforms and lead engineering teams. My work spans course delivery, learning analytics and the infrastructure behind them.
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/work-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/work-phone-light.svg"><img src="assets/work-light.svg" width="100%" alt="Copilot Studio agents: I worked on agents designed for Microsoft Teams. We started with one narrow assistant, then planned specialists behind a parent agent. 3D training: Two prototypes: a teaching hospital with simulated patients, and an evacuation walkthrough where fixed rules, not the AI, score the route. Voice and avatars: In the hospital prototype, students question simulated patients by voice. The model may only choose approved lines, because an invented symptom would teach a lie. Localisation: A course in Arabic can read smoothly and teach the wrong thing. In an internal tool I built, one model translates, another checks, rules catch slips, and an expert decides on meaning."></picture>
 
-I have 15 years of experience in product engineering and technical leadership. Currently leading a 40-person cross-functional team driving $1M+ in annual project value at MPS Interactive. Previously built and scaled platforms supporting 2,000+ professionals annually across 50+ parallel programs at MThree (Wiley Edge) for Morgan Stanley, Bank of America, State Street, HSBC, JP Morgan, and Standard Chartered.
+### How an assistant comes together
 
----
+My rule: **AI suggests, fixed rules check, a person approves what cannot be undone.** The drawing shows a general pattern, not a client system.
 
-## Open-source projects
+<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/assistant-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/assistant-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/assistant-phone-light.svg"><img src="assets/assistant-light.svg" width="100%" alt="How an assistant comes together, in five numbered parts. 1 Channel: Teams connects directly, Slack through a bridge. 2 Router. 3 Specialists. 4 Source: answers come from it. 5 Approval: a person stands between a specialist and an action."></picture>
 
-### Learning platforms
+1. **Channel.** Teams is a built-in channel of Copilot Studio. Slack needs a bridge that you write and run.
+2. **Router.** Keep it simple. When a question fits two specialists, ask the person.
+3. **Specialists.** Start with one. Split when a part has another owner, access rule or release schedule.
+4. **Source.** One knowledge base behind every channel. No source, no answer.
+5. **Approval.** A person approves the step that cannot be undone, not the conversation.
 
-| Project | What it does |
-|---|---|
-| [SCORM content validator](https://github.com/shastripranav/scorm-content-validator) | Checks SCORM 1.2 and 2004 packages before upload and fixes common issues. |
-| [xAPI Python client](https://github.com/shastripranav/xapi-python-client) | Sends and queries learning records from synchronous and asynchronous Python applications. |
-| [Learning server](https://github.com/shastripranav/mcp-learning-server) | Connects course catalogs, SCORM packages and xAPI records. |
-| [Learning analytics dashboard](https://github.com/shastripranav/xapi-learning-dashboard) | Shows completion, engagement and skill data. |
-| [Adaptive learning engine](https://github.com/shastripranav/adaptive-learning-engine) | Recommends courses using learner activity and course content. |
-| [GitHub autograder](https://github.com/shastripranav/github-autograder-action) | Grades programming assignments on correctness, quality, coverage and performance. |
+I see AI coding agents as part of day-to-day engineering, under the same rule: a written specification, tests, a separate review and a person's approval. I am building a small tool, still private, that checks the changes these agents make.
 
-### Services and infrastructure
+### Tools
 
-My [enterprise routing project](https://github.com/shastripranav/enterprise-agent-orchestrator) directs business questions to finance, operations and planning specialists. I also work on speech interfaces, API cost analysis and service monitoring with Prometheus and Grafana.
+**AI:** Microsoft Copilot Studio, OpenAI API, LangGraph, LangChain, CrewAI, Model Context Protocol, RAG, Groq, Whisper, ElevenLabs, Deepgram<br>**Software:** Python, FastAPI, TypeScript, React, Node.js, Three.js, PostgreSQL, Docker, Azure, AWS<br>**Learning:** SCORM, xAPI
 
----
+### Before this
 
-## 🛠️ Tech Stack
-
-**Development**
-`Python` `TypeScript` `React` `Node.js` `Java` `Spring Boot` `FastAPI` `MERN` `MEAN` `Solidity`
-
-**Cloud & DevOps**
-`AWS` `Azure` `Docker` `GitHub Actions` `Jenkins` `Prometheus` `Grafana` `CI/CD`
-
-**Data & Standards**
-`PostgreSQL` `MongoDB` `MySQL` `Tableau` `Power BI` `D3.js` `Recharts` `SCORM` `xAPI` `cmi5`
-
-**Blockchain**
-`Ethereum` `Solidity` `Hyperledger Fabric` `Smart Contracts`
-
----
-
-## 🏢 Career Snapshot
-
-| Role | Organization | Period |
-|------|-------------|--------|
-| **VP, Technology** | MPS Interactive | Jan 2025 – Present |
-| **Senior Director, Global Products** | MThree (Wiley Edge) | Feb 2021 – Dec 2024 |
-| **Program Director, Blockchain** | Amity University | Jul 2020 – Feb 2021 |
-| **Independent Tech Consultant** | BSE, INS Hamla, Great Learning & others | Jul 2018 – Feb 2021 |
-| **Assistant Professor** | KES's Shroff College & Eden Jr. College | Jun 2011 – May 2019 |
-
----
-
-## 📚 Publications
-
-- 📘 *Introduction to Advanced Computers* — Sheth Publishers (ISBN: 978-93-5149-798-1)
-- 📗 *Programming in AJAX for Complete Beginners* (ISBN: 978-81-964712-4-8)
-
-## 🏅 Certifications
-
-`Career Essentials in Software Development — Microsoft` · `Career Essentials in Data Analysis — Microsoft` · `Career Essentials in Project Management — Microsoft` · `Foundations of Project Management — Google` · `BTA Certified Blockchain Developer — Ethereum`
-
-## 🏆 Recognition
-
-- **Top Contributor** — MThree India All Hands Conference, 2023
-- **Star Faculty & Above and Beyond Call of Duty** — BSE Institute, 2018–2020
-
----
-
-## 📫 Reach Me
-
-**For collaboration, consulting, or conversation about enterprise learning platforms:**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shastripranav)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ShastriPranav@gmail.com)
-
-**For issues or contributions on any repo above:** open an issue or PR directly on the repository — I respond within 48 hours.
+From 2021 to 2024 I was at MThree, from Course Lead to Senior Director, Global Products and AI Center of Excellence. Before that I worked as an independent consultant, and I taught computer science from 2011 to 2019.
