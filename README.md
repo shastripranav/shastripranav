@@ -3,9 +3,9 @@
   <img src="assets/pranav.svg" width="100%" alt="Pranav Shastri, VP of Technology at Liberate Global. Enterprise AI, data science and software delivery.">
 </picture>
 
-**[Portfolio](https://shastripranav.github.io/)** · [Client engagement](https://shastripranav.github.io/routing.html) · [Case studies](https://shastripranav.github.io/#work) · [LinkedIn](https://www.linkedin.com/in/shastripranav/) · [Podcast](https://brandonhall.com/podcast/excellence-at-work-episode-313-balancing-ai-and-human-insight-a-new-era-of-learning/)
+**[Portfolio](https://shastripranav.github.io/shastripranav/)** · [Client engagement](https://shastripranav.github.io/shastripranav/routing.html) · [Case studies](https://shastripranav.github.io/shastripranav/#work) · [LinkedIn](https://www.linkedin.com/in/shastripranav/) · [Podcast](https://brandonhall.com/podcast/excellence-at-work-episode-313-balancing-ai-and-human-insight-a-new-era-of-learning/)
 
-**A client expanded an AI pilot I led into a multi-phase engagement.** I designed the routing logic for requests that needed help from several specialist agents. My team and I combined business rules with a language model using Microsoft Copilot Studio, LangChain and MCP. [Explore the routing decisions](https://shastripranav.github.io/routing.html#explore).
+**A client expanded an AI pilot I led into a multi-phase engagement.** I designed the routing logic for requests that needed help from several specialist agents. My team and I combined business rules with a language model using Microsoft Copilot Studio, LangChain and MCP. [Explore the routing decisions](https://shastripranav.github.io/shastripranav/routing.html#explore).
 
 At Liberate Global, I manage the technology budget and lead **40 people through six direct reports**. I oversee delivery across **100+ client projects a year** in enterprise AI and digital learning. I work with project managers from kickoff to release and stay involved in architecture, coding and code reviews.
 
@@ -23,13 +23,13 @@ With development dependencies installed, run <code>pytest -v</code> from the mon
 
 ## Selected work
 
-<p><a href="https://shastripranav.github.io/translation.html"><img width="32%" src="assets/documents.svg" alt="Multilingual document delivery"></a>&nbsp;<a href="https://shastripranav.github.io/quoting.html"><img width="32%" src="assets/controls.svg" alt="Commercial quoting controls"></a>&nbsp;<a href="https://shastripranav.github.io/campaign.html"><img width="32%" src="assets/ranking.svg" alt="Campaign response analysis"></a></p>
+<p><a href="https://shastripranav.github.io/shastripranav/translation.html"><img width="32%" src="assets/documents.svg" alt="Multilingual document delivery"></a>&nbsp;<a href="https://shastripranav.github.io/shastripranav/quoting.html"><img width="32%" src="assets/controls.svg" alt="Commercial quoting controls"></a>&nbsp;<a href="https://shastripranav.github.io/shastripranav/campaign.html"><img width="32%" src="assets/ranking.svg" alt="Campaign response analysis"></a></p>
 
-**[Multilingual delivery](https://shastripranav.github.io/translation.html)** · My team checked a 59-page proposal, then tested new PDFs in nine languages. All nine produced editable translations. None reproduced the layout automatically, so we recommended keeping that feature in development.
+**[Multilingual delivery](https://shastripranav.github.io/shastripranav/translation.html)** · My team checked a 59-page proposal, then tested new PDFs in nine languages. All nine produced editable translations. None reproduced the layout automatically, so we recommended keeping that feature in development.
 
-**[Commercial quoting](https://shastripranav.github.io/quoting.html)** · I led an internal pilot where sellers could search similar proposals. Discount exceptions required approval. We verified data recovery across 21 tables after a restore.
+**[Commercial quoting](https://shastripranav.github.io/shastripranav/quoting.html)** · I led an internal pilot where sellers could search similar proposals. Discount exceptions required approval. We verified data recovery across 21 tables after a restore.
 
-**[Campaign targeting](https://shastripranav.github.io/campaign.html#explore)** · Call duration is unknown when choosing whom to call. Explore a ranking using only prior campaign outcomes and see how tied scores affect the shortlist.
+**[Campaign targeting](https://shastripranav.github.io/shastripranav/campaign.html#explore)** · Call duration is unknown when choosing whom to call. Explore a ranking using only prior campaign outcomes and see how tied scores affect the shortlist.
 
 ## Leadership and engineering
 
@@ -40,10 +40,10 @@ With development dependencies installed, run <code>pytest -v</code> from the mon
 
 **AI governance.** Before widening access, I check whose identity an agent uses, which records it can read and what its logs retain. I want a named reviewer who can inspect the evidence and decline a consequential action.
 
-**Cloud economics.** I led the move to self-hosted models on AWS and Azure for selected workloads. Model API spending fell by **30%**. The full cost comparison also includes capacity, maintenance and support. [Try a hosting cost comparison](https://shastripranav.github.io/#hosting).
+**Cloud economics.** I led the move to self-hosted models on AWS and Azure for selected workloads. Model API spending fell by **30%**. The full cost comparison also includes capacity, maintenance and support. [Try a hosting cost comparison](https://shastripranav.github.io/shastripranav/#hosting).
 
 **Global teams.** At mthree, I progressed to Senior Director of Global Products and led the setup of the Global Innovation & AI Center of Excellence and its governance board. During the ownership transition, I retained **over 80% of a 40-person global team**.
 
-**Voice and 3D.** Our patient simulation lets a reviewer connect feedback to individual exchanges and compare attempts. [Explore a sample exchange](https://shastripranav.github.io/#voice).
+**Voice and 3D.** Our patient simulation lets a reviewer connect feedback to individual exchanges and compare attempts. [Explore a sample exchange](https://shastripranav.github.io/shastripranav/#voice).
 
-[Career since 2011](https://shastripranav.github.io/#experience) · [AI governance and privacy on LinkedIn](https://www.linkedin.com/posts/shastripranav_enterpriseai-digitaltransformation-datagovernance-activity-7452929255790927872-rZDW) · [My conversation with Michael Rochelle on *Excellence at Work*](https://brandonhall.com/podcast/excellence-at-work-episode-313-balancing-ai-and-human-insight-a-new-era-of-learning/)
+[Career since 2011](https://shastripranav.github.io/shastripranav/#experience) · [AI governance and privacy on LinkedIn](https://www.linkedin.com/posts/shastripranav_enterpriseai-digitaltransformation-datagovernance-activity-7452929255790927872-rZDW) · [My conversation with Michael Rochelle on *Excellence at Work*](https://brandonhall.com/podcast/excellence-at-work-episode-313-balancing-ai-and-human-insight-a-new-era-of-learning/)
