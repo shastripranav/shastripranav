@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="400" viewBox="0 0 650 400" role="img" aria-labelledby="t">
+<title id="t">Illustrative translation review. Ten working days becomes ten days. The number matches, but the deadline changes.</title>
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#e3f3f3"/><stop offset=".34" stop-color="#f3f8fa"/><stop offset="1" stop-color="#f5f9fc"/></linearGradient>
+<linearGradient id="sheet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#163c62"/><stop offset="1" stop-color="#0a2843"/></linearGradient>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#6faab4" opacity=".32"/></pattern>
+</defs>
+<rect x="1" y="1" width="648" height="398" rx="16" fill="url(#paper)" stroke="#d0e3e9" stroke-width="2"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#132f49">
+<text x="30" y="44" fill="#126f74" font-weight="700" font-size="18" letter-spacing="1.85">ILLUSTRATIVE TRANSLATION CHECK</text>
+<text x="30" y="99" fill="#415d74" font-weight="600" font-size="22" letter-spacing="0">Source</text>
+<text x="30" y="139" fill="#132f49" font-weight="500" font-size="33" letter-spacing="0">Finish within 10 <tspan fill="#075e61" font-weight="700">working</tspan> days.</text>
+<text x="30" y="196" fill="#415d74" font-weight="600" font-size="22" letter-spacing="0">Back-translation</text>
+<text x="30" y="237" fill="#132f49" font-weight="500" font-size="33" letter-spacing="0">Finish within 10 days.</text>
+<path d="M30 268H620" stroke="#cadae5" stroke-width="2"/>
+<g transform="translate(47 309) scale(1.1333333333333333)"><circle r="15" fill="#08736e"/><path d="M-7 0l5 5L8 -6" stroke="#fff" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="80" y="318" fill="#0a625e" font-weight="600" font-size="26" letter-spacing="0">Number matches</text>
+<g transform="translate(47 359) scale(1.1333333333333333)"><circle r="15" fill="#9a5204"/><path d="M0 -7V1M0 7v.4" stroke="#fff" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="80" y="368" fill="#794508" font-weight="600" font-size="25" letter-spacing="0">The missing word changes the deadline.</text>
+</g></svg>

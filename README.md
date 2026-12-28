@@ -1,27 +1,61 @@
-<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg"><img src="assets/banner-light.svg" width="100%" alt="Pranav Shastri, VP of Technology. I judge an AI assistant by the questions it refuses. Drawing: in a 3D room, a student talks with a simulated patient; two posters show a Latin and an Arabic letter."></picture>
+<picture>
+  <source media="(max-width: 620px)" srcset="assets/pranav-mobile.svg">
+  <img src="assets/pranav.svg" width="100%" alt="Pranav Shastri, VP of Technology at Liberate Global. Enterprise AI, data science and software delivery.">
+</picture>
 
-I am **VP of Technology** at Liberate Global (MPS Interactive Systems), a digital learning company. I work on AI agents, localisation, and 3D training prototypes with voice and avatars. You can reach me on [LinkedIn](https://linkedin.com/in/shastripranav).
+I lead a **40-person team at Liberate Global** through six direct reports. We support **100+ client projects a year** across enterprise AI and digital learning. I manage the technology budget, represent our engineering and product teams in client pitches, and stay involved in architecture, coding and code reviews.
 
-<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/work-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/work-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/work-phone-light.svg"><img src="assets/work-light.svg" width="100%" alt="Copilot Studio agents: I worked on agents designed for Microsoft Teams. We started with one narrow assistant, then planned specialists behind a parent agent. 3D training: Two prototypes: a teaching hospital with simulated patients, and an evacuation walkthrough where fixed rules, not the AI, score the route. Voice and avatars: In the hospital prototype, students question simulated patients by voice. The model may only choose approved lines, because an invented symptom would teach a lie. Localisation: A course in Arabic can read smoothly and teach the wrong thing. In an internal tool I built, one model translates, another checks, rules catch slips, and an expert decides on meaning."></picture>
+**One client expanded an AI pilot I led into a multi-phase engagement.** The problem was deciding which specialists should handle requests that crossed business functions. I designed the routing logic and led the build using Microsoft Copilot Studio, LangChain and the Model Context Protocol (MCP). Combining business rules with a language model helped shorten the client’s turnaround time.
 
-### How an assistant comes together
+## Engineering and delivery
 
-My rule: **AI suggests, fixed rules check, a person approves what cannot be undone.** The drawing shows a general pattern, not a client system.
+**Cloud strategy.** I led the move from managed model APIs to self-hosted models on AWS and Azure for selected workloads. That reduced our API spend. To judge the full cost, I also account for idle capacity, maintenance and the engineering time it takes to keep the service running.
 
-<picture><source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="assets/assistant-dark.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/assistant-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/assistant-phone-light.svg"><img src="assets/assistant-light.svg" width="100%" alt="How an assistant comes together, in five numbered parts. 1 Channel: Teams connects directly, Slack through a bridge. 2 Router. 3 Specialists. 4 Source: answers come from it. 5 Approval: a person stands between a specialist and an action."></picture>
+**Applied data science.** I built regression and time-series models to forecast learner outcomes and flag dropout risk during onboarding. When choosing an alert threshold, I want to know how many people the team can contact in a week and which learners we risk missing.
 
-1. **Channel.** Teams is a built-in channel of Copilot Studio. Slack needs a bridge that you write and run.
-2. **Router.** Keep it simple. When a question fits two specialists, ask the person.
-3. **Specialists.** Start with one. Split when a part has another owner, access rule or release schedule.
-4. **Source.** One knowledge base behind every channel. No source, no answer.
-5. **Approval.** A person approves the step that cannot be undone, not the conversation.
+**Engineering leadership.** At mthree, I led the setup of the Global Innovation & AI Center of Excellence and its cross-functional governance board. I aligned engineering standards across India, EMEA and APAC and built automated code assessment with GitHub Actions for a platform supporting **50+ concurrent programmes**.
 
-I see AI coding agents as part of day-to-day engineering, under the same rule: a written specification, tests, a separate review and a person's approval. I am building a small tool, still private, that checks the changes these agents make.
+**Platform modernisation.** I led the upgrade of PHP applications built up to 15 years earlier. We moved them to React and Node.js, fixed long-standing defects and added features.
 
-### Tools
+## When is an AI pilot ready to expand?
 
-**AI:** Microsoft Copilot Studio, OpenAI API, LangGraph, LangChain, CrewAI, Model Context Protocol, RAG, Groq, Whisper, ElevenLabs, Deepgram<br>**Software:** Python, FastAPI, TypeScript, React, Node.js, Three.js, PostgreSQL, Docker, Azure, AWS<br>**Learning:** SCORM, xAPI
+I start with a difficult case and ask the people who handled it where the work stalled. In localisation, for example, faster drafting can move hours of work to the reviewer.
 
-### Before this
+For Arabic localisation, we used one model to translate and a second to review. Software checked numbers, links and terminology. A subject expert made the final call on meaning.
 
-From 2021 to 2024 I was at MThree, from Course Lead to Senior Director, Global Products and AI Center of Excellence. Before that I worked as an independent consultant, and I taught computer science from 2011 to 2019.
+<picture>
+  <source media="(max-width: 620px)" srcset="assets/review-mobile.svg">
+  <img src="assets/review.svg" width="100%" alt="Illustrative translation check. The source allows 10 working days. The back-translation allows 10 days. The number matches, but the missing word changes the deadline.">
+</picture>
+
+I’d measure **time to an approved translation**, including corrections, and track errors in meaning that passed the automated checks.
+
+For a **Copilot Studio rollout**, my first step is to check whose permissions the agent uses, what it can read and what the logs retain. I’d pilot one workflow, name the person responsible for exceptions and agree which actions need human approval. The process owner and I can then compare turnaround, accuracy and escalations with the original workflow each week. If someone can retrieve a record they shouldn’t see, I’d stop the rollout until access is fixed and retested.
+
+## Code you can inspect
+
+- **[Monitoring AI services](https://github.com/shastripranav/service-monitoring-dashboards/blob/main/src/ai_monitor/agent_metrics.py#L35-L65)** · An assistant can return a generic reply without raising an error. My Prometheus code counts fallbacks separately so an operator can spot the difference.
+- **[Ranking recommendations](https://github.com/shastripranav/adaptive-learning-engine/blob/main/backend/src/engine/hybrid.py)** · This example uses synthetic data to show how learner activity and course content each contribute to a recommendation.
+
+<details>
+<summary><strong>More on architecture, voice and 3D</strong></summary>
+
+I’ve used Azure OpenAI and Amazon Bedrock to prototype before deciding where to host a workload. Data residency, expected demand and who will operate the service all influence that decision.
+
+In a browser-based 3D prototype, a learner can interrupt a virtual patient and ask another question. The system selects from prepared answers so the facts of the case stay consistent as the conversation changes.
+
+</details>
+
+<details>
+<summary><strong>Career progression</strong></summary>
+
+I started in computer science education in 2011 and moved into consulting on data science, machine learning and blockchain projects. At mthree, I progressed from Course Lead to Senior Director of Global Products between 2021 and 2024. I joined Liberate Global as VP of Technology in 2025.
+
+</details>
+
+## Writing and conversations
+
+- [The questions boards ask about AI governance](https://www.linkedin.com/posts/shastripranav_enterpriseai-digitaltransformation-datagovernance-activity-7452929255790927872-rZDW) · Identity, access and where enterprise data goes.
+- [Balancing AI and Human Insight: A New Era of Learning](https://brandonhall.com/podcast/excellence-at-work-episode-313-balancing-ai-and-human-insight-a-new-era-of-learning/) · My conversation with Michael Rochelle on Brandon Hall Group’s *Excellence at Work*, episode 313.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/shastripranav/)
