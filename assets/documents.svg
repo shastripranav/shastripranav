@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img"><title>Translating a designed document</title>
+ <defs>
+ <linearGradient id="bg" x2=".92" y2=".92"><stop stop-color="#ecf6ff"/><stop offset="1" stop-color="#b4d8f5"/></linearGradient>
+ <linearGradient id="ink" x2=".27" y2=".9"><stop stop-color="#519be2"/><stop offset="1" stop-color="#164c93"/></linearGradient>
+ <linearGradient id="light" x1="0" y1="0" x2=".41" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#ecf6ff"/></linearGradient>
+ <linearGradient id="face" x2="1" y2="1"><stop stop-color="#519be2"/><stop offset="1" stop-color="#77edec"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#77edec"/><stop offset=".55" stop-color="#519be2"/><stop offset=".56" stop-color="#164c93"/><stop offset="1" stop-color="#77edec"/></linearGradient>
+ <pattern id="grid" patternUnits="userSpaceOnUse" width="88" height="44"><path d="M0 0L88 44 M0 44L88 0" fill="none" stroke="#164c93" stroke-width="1" opacity=".115"/></pattern>
+ <pattern id="paper" patternUnits="userSpaceOnUse" width="12" height="12"><circle cx="1" cy="1" r=".8" fill="#164c93" opacity=".23"/></pattern>
+ <filter id="shadow" x="-60%" y="-55%" width="230%" height="260%"><feGaussianBlur stdDeviation="14"/></filter>
+ <filter id="lift" x="-45%" y="-55%" width="200%" height="245%"><feDropShadow dx="-3" dy="12" stdDeviation="10" flood-color="#164c93" flood-opacity=".23"/></filter>
+ </defs>
+ <rect width="720" height="396" fill="url(#bg)"/><rect width="720" height="396" fill="url(#grid)"/>
+ <path d="M0 310L620 0 M720 354L12 0 M0 58L676 396" stroke="#164c93" opacity=".16" fill="none" stroke-dasharray="5 6"/>
+ <path d="M75 143h18m-9-9v18 M581 302h18m-9-9v18 M612 78h18m-9-9v18 M132 331h18m-9-9v18" stroke="#164c93" stroke-width="1.6" opacity=".55"/>
+ <ellipse cx="359" cy="314" rx="159" ry="27" fill="#164c93" filter="url(#shadow)" opacity=".18"/><ellipse cx="350" cy="225" rx="262" ry="96" fill="none" stroke="#164c93" opacity=".26" stroke-dasharray="5 7" stroke-width="2" transform="rotate(-17 350 225)"/>
+ <g filter="url(#lift)"><g transform="matrix(1 -.29 0 1 188 90)"><rect x="-4" y="5" width="168" height="215" rx="12" fill="#519be2"/><rect width="168" height="215" rx="12" fill="url(#ink)" stroke="white" stroke-width="1.6"/>
+ <rect x="24" y="21" width="27" height="4" rx="2" fill="#77edec"/><text x="22" y="85" font-size="72" font-weight="600" font-family="Helvetica Neue,Kohinoor Devanagari,Arial,sans-serif" fill="white">A</text><g stroke="#d6f4ff" stroke-linecap="round" stroke-width="5" opacity=".75"><path d="M25 111h110m-110 14h86m-86 14h100M25 181h47m-47 14h74"/></g>
+ <path d="M110 72h35m-35-12h24m-24-12h30" stroke="#77edec" stroke-width="4" stroke-linecap="round"/></g><g transform="matrix(1 -.29 0 1 341 165)"><rect x="-4" y="5" width="168" height="215" rx="12" fill="#519be2"/><rect width="168" height="215" rx="12" fill="url(#light)" stroke="white" stroke-width="1.6"/>
+ <rect x="24" y="21" width="27" height="4" rx="2" fill="#77edec"/><text x="22" y="85" font-size="72" font-weight="600" font-family="Helvetica Neue,Kohinoor Devanagari,Arial,sans-serif" fill="#164c93">अ</text><g stroke="#519be2" stroke-linecap="round" stroke-width="5" opacity=".75"><path d="M25 111h110m-110 14h86m-86 14h100M25 181h47m-47 14h74"/></g>
+ <path d="M110 72h35m-35-12h24m-24-12h30" stroke="#77edec" stroke-width="4" stroke-linecap="round"/></g></g>
+ <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="#164c93"><path d="M390 62q57-21 71 21l-16-4m16 4 7-16M300 335q-57 21-71-21l16 4m-16-4-7 16"/></g>
+ <g filter="url(#lift)"><circle cx="503" cy="287" r="39" fill="#103e77" stroke="white" stroke-width="3"/><path d="M486 286l12 12 23-25" stroke="#77edec" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/></g></svg>

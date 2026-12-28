@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img"><title>A pricing rule with a separate approval step</title>
+ <defs>
+ <linearGradient id="bg" x2=".92" y2=".92"><stop stop-color="#e3fbf5"/><stop offset="1" stop-color="#a0e0d5"/></linearGradient>
+ <linearGradient id="ink" x2=".27" y2=".9"><stop stop-color="#28b4ae"/><stop offset="1" stop-color="#075262"/></linearGradient>
+ <linearGradient id="light" x1="0" y1="0" x2=".41" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#e3fbf5"/></linearGradient>
+ <linearGradient id="face" x2="1" y2="1"><stop stop-color="#28b4ae"/><stop offset="1" stop-color="#8df8da"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#8df8da"/><stop offset=".55" stop-color="#28b4ae"/><stop offset=".56" stop-color="#075262"/><stop offset="1" stop-color="#8df8da"/></linearGradient>
+ <pattern id="grid" patternUnits="userSpaceOnUse" width="88" height="44"><path d="M0 0L88 44 M0 44L88 0" fill="none" stroke="#075262" stroke-width="1" opacity=".115"/></pattern>
+ <pattern id="paper" patternUnits="userSpaceOnUse" width="12" height="12"><circle cx="1" cy="1" r=".8" fill="#075262" opacity=".23"/></pattern>
+ <filter id="shadow" x="-60%" y="-55%" width="230%" height="260%"><feGaussianBlur stdDeviation="14"/></filter>
+ <filter id="lift" x="-45%" y="-55%" width="200%" height="245%"><feDropShadow dx="-3" dy="12" stdDeviation="10" flood-color="#075262" flood-opacity=".23"/></filter>
+ </defs>
+ <rect width="720" height="396" fill="url(#bg)"/><rect width="720" height="396" fill="url(#grid)"/>
+ <path d="M0 310L620 0 M720 354L12 0 M0 58L676 396" stroke="#075262" opacity=".16" fill="none" stroke-dasharray="5 6"/>
+ <path d="M75 143h18m-9-9v18 M581 302h18m-9-9v18 M612 78h18m-9-9v18 M132 331h18m-9-9v18" stroke="#075262" stroke-width="1.6" opacity=".55"/>
+ <ellipse cx="359" cy="314" rx="159" ry="27" fill="#075262" filter="url(#shadow)" opacity=".18"/><path d="M80 220l150-75m276 6 132-66M548 190l87 43-50 25M88 221l70 35" stroke="#075262" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+ <g fill="white" stroke="#075262" stroke-width="2"><circle cx="80" cy="220" r="6"/><circle cx="638" cy="85" r="6"/><circle cx="585" cy="258" r="6"/></g>
+ <g filter="url(#lift)"><g transform="translate(350 242)"><path d="M-161-1v14q0 7 10 12l130 63q21 11 42 0l130-63q10-5 10-12V-1Z" fill="url(#edge)"/><path d="M-151-11l130-64q21-11 42 0l130 64q21 11 0 22L21 75q-21 11-42 0l-130-64q-21-11 0-22Z" fill="url(#ink)" stroke="white" stroke-width="2"/></g><g transform="translate(350 201)"><path d="M-161-1v14q0 7 10 12l130 63q21 11 42 0l130-63q10-5 10-12V-1Z" fill="url(#edge)"/><path d="M-151-11l130-64q21-11 42 0l130 64q21 11 0 22L21 75q-21 11-42 0l-130-64q-21-11 0-22Z" fill="url(#face)" stroke="white" stroke-width="2"/></g><g transform="translate(350 156)"><path d="M-161-1v14q0 7 10 12l130 63q21 11 42 0l130-63q10-5 10-12V-1Z" fill="url(#edge)"/><path d="M-151-11l130-64q21-11 42 0l130 64q21 11 0 22L21 75q-21 11-42 0l-130-64q-21-11 0-22Z" fill="url(#light)" stroke="white" stroke-width="2"/></g></g>
+ <g transform="matrix(1 -.5 1 .5 211 156)" stroke="#28b4ae" stroke-width="4" stroke-linecap="round"><path d="M16 26h56m-56 17h91M16 60h82M16 77h52m-52 17h66m-66 17h34M86 26h32"/></g>
+ <g transform="translate(418 49) skewY(-13)" filter="url(#lift)">
+ <path d="M0-2Q35 22 72 18v47q0 55-72 94-72-32-72-94V18Q-35 22 0-2" fill="url(#ink)" stroke="white" stroke-width="4"/>
+ <path d="M0 13Q30 32 59 31v34q0 46-59 79-59-31-59-79V31Q-30 32 0 13Z" fill="#075262" fill-opacity=".32" stroke="#8df8da" stroke-width="1.6"/>
+ <path d="M-26 76l18 20 37-43" stroke="white" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

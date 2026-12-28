@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="396" viewBox="0 0 720 396" role="img"><title>A campaign ranking compared with a baseline</title>
+ <defs>
+ <linearGradient id="bg" x2=".92" y2=".92"><stop stop-color="#f2efff"/><stop offset="1" stop-color="#c7c9fb"/></linearGradient>
+ <linearGradient id="ink" x2=".27" y2=".9"><stop stop-color="#9097fc"/><stop offset="1" stop-color="#37387a"/></linearGradient>
+ <linearGradient id="light" x1="0" y1="0" x2=".41" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#f2efff"/></linearGradient>
+ <linearGradient id="face" x2="1" y2="1"><stop stop-color="#9097fc"/><stop offset="1" stop-color="#c9bbff"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#c9bbff"/><stop offset=".55" stop-color="#9097fc"/><stop offset=".56" stop-color="#37387a"/><stop offset="1" stop-color="#c9bbff"/></linearGradient>
+ <pattern id="grid" patternUnits="userSpaceOnUse" width="88" height="44"><path d="M0 0L88 44 M0 44L88 0" fill="none" stroke="#37387a" stroke-width="1" opacity=".115"/></pattern>
+ <pattern id="paper" patternUnits="userSpaceOnUse" width="12" height="12"><circle cx="1" cy="1" r=".8" fill="#37387a" opacity=".23"/></pattern>
+ <filter id="shadow" x="-60%" y="-55%" width="230%" height="260%"><feGaussianBlur stdDeviation="14"/></filter>
+ <filter id="lift" x="-45%" y="-55%" width="200%" height="245%"><feDropShadow dx="-3" dy="12" stdDeviation="10" flood-color="#37387a" flood-opacity=".23"/></filter>
+ </defs>
+ <rect width="720" height="396" fill="url(#bg)"/><rect width="720" height="396" fill="url(#grid)"/>
+ <path d="M0 310L620 0 M720 354L12 0 M0 58L676 396" stroke="#37387a" opacity=".16" fill="none" stroke-dasharray="5 6"/>
+ <path d="M75 143h18m-9-9v18 M581 302h18m-9-9v18 M612 78h18m-9-9v18 M132 331h18m-9-9v18" stroke="#37387a" stroke-width="1.6" opacity=".55"/>
+ <ellipse cx="359" cy="314" rx="159" ry="27" fill="#37387a" filter="url(#shadow)" opacity=".18"/><path d="M130 278L470 108l119 60-340 170Z" fill="url(#light)" fill-opacity=".5" stroke="white" stroke-width="2"/>
+ <path d="M135 267V92l339-169v175Z" fill="url(#paper)"/><g stroke="#37387a" stroke-width="1.6" opacity=".5" fill="none" stroke-dasharray="5 6"><path d="M160 260 520 80M160 210 520 30M160 160 520-20"/></g>
+ <g filter="url(#lift)"><g transform="translate(228,309)"><path d="M-22-11V-55L0-44V0Z" fill="#9097fc"/><path d="M0 0 V-44L22-55V-11Z" fill="#5559ab"/><path d="M-22-55l22-11 22 11-22 11Z" fill="white" stroke="white" stroke-width="1.4"/></g><g transform="translate(285,286)"><path d="M-22-11V-78L0-67V0Z" fill="url(#ink)"/><path d="M0 0 V-67L22-78V-11Z" fill="#37387a"/><path d="M-22-78l22-11 22 11-22 11Z" fill="#c9bbff" stroke="white" stroke-width="1.4"/></g><g transform="translate(342,263)"><path d="M-22-11V-124L0-113V0Z" fill="url(#ink)"/><path d="M0 0 V-113L22-124V-11Z" fill="#37387a"/><path d="M-22-124l22-11 22 11-22 11Z" fill="#c9bbff" stroke="white" stroke-width="1.4"/></g><g transform="translate(399,240)"><path d="M-22-11V-140L0-129V0Z" fill="url(#ink)"/><path d="M0 0 V-129L22-140V-11Z" fill="#37387a"/><path d="M-22-140l22-11 22 11-22 11Z" fill="#c9bbff" stroke="white" stroke-width="1.4"/></g><g transform="translate(456,217)"><path d="M-22-11V-175L0-164V0Z" fill="url(#ink)"/><path d="M0 0 V-164L22-175V-11Z" fill="#37387a"/><path d="M-22-175l22-11 22 11-22 11Z" fill="#c9bbff" stroke="white" stroke-width="1.4"/></g></g>
+ <path d="M191 315 536 140" stroke="white" stroke-width="4" stroke-dasharray="7 7"/>
+ <path d="M251 292Q332 279 364 217T479 124L521 75" stroke="#37387a" stroke-width="11" fill="none" stroke-linecap="round"/>
+ <path d="M251 292Q332 279 364 217T479 124L521 75" stroke="#86ffe7" stroke-width="6" fill="none" stroke-linecap="round"/>
+ <g fill="white" stroke="#37387a" stroke-width="4"><circle cx="251" cy="292" r="8"/><circle cx="364" cy="217" r="8"/><circle cx="479" cy="124" r="8"/><circle cx="521" cy="75" r="10"/></g></svg>

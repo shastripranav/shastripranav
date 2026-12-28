@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Enterprise AI routing · Pranav Shastri</title><link rel="icon" href="assets/avatar.png">
+<link rel="stylesheet" href="assets/site.css"><script defer src="assets/site.js"></script><link rel="stylesheet" href="assets/cases.css"><script defer src="assets/interaction.js"></script></head>
+<body id="top" class="case">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap navwrap"><a class="logo" href="index.html#top" aria-label="Pranav Shastri, home"><svg viewBox="0 0 452 385" aria-hidden="true"><path fill="none" stroke="#f5fcff" stroke-width="48" d="M26 356V44h115a89 89 0 1 1 0 178H26"/><path d="M409 139C342 66 251 103 251 157S416 199 416 299C416 376 279 386 226 311" stroke="#66dfcd" stroke-width="48" fill="none"/></svg><span>Pranav Shastri</span></a>
+<nav id="mainnav" aria-label="Primary"><a href="index.html#work">Case studies</a><a href="index.html#experience">Experience</a><a href="index.html#writing">Perspectives</a></nav><a class="gh" href="https://github.com/shastripranav"><svg class="githubmark" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38l-.01-1.49c-2.23.49-2.7-1.07-2.7-1.07-.36-.92-.89-1.16-.89-1.16-.73-.5.06-.49.06-.49.8.06 1.22.83 1.22.83.71 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.35-1.01.08-2.12 0 0 .67-.22 2.2.82A7.62 7.62 0 0 1 8 3.76c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.43 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.74.54 1.49l-.01 2.29c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> GitHub<span> profile</span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+<button id="menu" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainnav"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h18M3 17h18"/></svg></button></div></header>
+<main id="main">
+<section class="wrap casehead">
+<a class="back" href="index.html#work"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg> All case studies</a>
+<div class="caseintro"><div><div class="label">Enterprise AI <span> / </span> Client engagement</div>
+<h1>One request, several teams</h1><p>A client needed a way to route work that crossed business functions. I designed the routing logic and led the team that built the pilot.</p>
+<a class="to-demo" href="#explore">Explore a routing decision <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a></div><img src="assets/routing.svg" width="720" height="396" alt=""></div>
+<div class="scope"><div><h2>What we built</h2><p>We combined business rules with a language model to select the specialist agents a request needed. I led the integration using Microsoft Copilot Studio, LangChain and the Model Context Protocol (MCP).</p></div><div><h2>What changed for the client</h2><p>The client processed requests faster in this workflow and expanded the proof of concept into a multi-phase engagement.</p></div></div></section>
+<section id="explore"><div class="wrap"><div class="label">Interactive example</div>
+<h2>When should the system stop?</h2>
+<p class="explainer">Imagine a field service team handling equipment requests. Choose a request to see where a specialist can help and where a person needs to step in.</p>
+<div class="experiment route-lab">
+<div class="scenarios" role="group" aria-label="Choose a fictional request">
+<button data-scenario="0" aria-pressed="true"><span>01</span>Check availability <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+<button data-scenario="1" aria-pressed="false"><span>02</span>Change an order <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+<button data-scenario="2" aria-pressed="false"><span>03</span>Ambiguous request <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+<button data-scenario="3" aria-pressed="false"><span>04</span>Restricted information <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+</div>
+<div class="decision" aria-live="polite" aria-atomic="true">
+<blockquote id="request">“Can we get a spare pump to the west site by Friday?”</blockquote>
+<div class="steps"><div><span>Specialists</span><b id="specialist">Inventory and dispatch</b></div><div><span>Decision</span><b id="rule">Read only</b></div></div>
+<p id="why">Check stock and delivery windows using the requester’s access. Report the available options and leave the order unchanged.</p></div></div>
+<p class="fine">This scripted example uses fictional requests to illustrate how I think about access and approvals. It runs locally and contains no client records or production logic.</p></div></section>
+<section class="wrap story"><h2>What I would require before scaling</h2>
+<div><p><strong>Agree on a baseline.</strong> I’d ask the process owner to walk through a difficult handoff, then compare elapsed time, reassignments and escalations with the existing process. A quick first reply can still leave someone waiting for the right team.</p>
+<p><strong>Test the boundaries.</strong> I’d replay the same request under different permissions, inspect the records each specialist could read and check what the logs retained. If an agent returned restricted information, I would pause expansion until the team fixed and retested access.</p>
+<p><strong>Name the decision owner.</strong> For a consequential change, the reviewer should see the proposed action and its supporting evidence, with the authority to reject or escalate it.</p></div></section>
+<div class="wrap endlinks"><a class="back" href="index.html#work"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></svg> All case studies</a><a class="back" href="translation.html">Beyond the first translation <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a></div>
+</main>
+<footer><div class="wrap"><div><strong>Pranav Shastri</strong><span>Mumbai, India</span></div><div><a href="https://www.linkedin.com/in/shastripranav/" class="" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a><a href="https://github.com/shastripranav">GitHub profile <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></svg></a><a href="#top">Back to top <span class="backtop"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></span></a></div></div></footer>
+</body></html>
