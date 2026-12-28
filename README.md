@@ -3,59 +3,47 @@
   <img src="assets/pranav.svg" width="100%" alt="Pranav Shastri, VP of Technology at Liberate Global. Enterprise AI, data science and software delivery.">
 </picture>
 
-I lead a **40-person team at Liberate Global** through six direct reports. We support **100+ client projects a year** across enterprise AI and digital learning. I manage the technology budget, represent our engineering and product teams in client pitches, and stay involved in architecture, coding and code reviews.
+**[Portfolio](https://shastripranav.github.io/)** · [Client engagement](https://shastripranav.github.io/routing.html) · [Case studies](https://shastripranav.github.io/#work) · [LinkedIn](https://www.linkedin.com/in/shastripranav/) · [Podcast](https://brandonhall.com/podcast/excellence-at-work-episode-313-balancing-ai-and-human-insight-a-new-era-of-learning/)
 
-**One client expanded an AI pilot I led into a multi-phase engagement.** The problem was deciding which specialists should handle requests that crossed business functions. I designed the routing logic and led the build using Microsoft Copilot Studio, LangChain and the Model Context Protocol (MCP). Combining business rules with a language model helped shorten the client’s turnaround time.
+**A client expanded an AI pilot I led into a multi-phase engagement.** I designed the routing logic for requests that needed help from several specialist agents. My team and I combined business rules with a language model using Microsoft Copilot Studio, LangChain and MCP. [Explore the routing decisions](https://shastripranav.github.io/routing.html#explore).
 
-## Engineering and delivery
-
-**Cloud strategy.** I led the move from managed model APIs to self-hosted models on AWS and Azure for selected workloads. That reduced our API spend. To judge the full cost, I also account for idle capacity, maintenance and the engineering time it takes to keep the service running.
-
-**Applied data science.** I built regression and time-series models to forecast learner outcomes and flag dropout risk during onboarding. When choosing an alert threshold, I want to know how many people the team can contact in a week and which learners we risk missing.
-
-**Engineering leadership.** At mthree, I led the setup of the Global Innovation & AI Center of Excellence and its cross-functional governance board. I aligned engineering standards across India, EMEA and APAC and built automated code assessment with GitHub Actions for a platform supporting **50+ concurrent programmes**.
-
-**Platform modernisation.** I led the upgrade of PHP applications built up to 15 years earlier. We moved them to React and Node.js, fixed long-standing defects and added features.
-
-## When is an AI pilot ready to expand?
-
-I start with a difficult case and ask the people who handled it where the work stalled. In localisation, for example, faster drafting can move hours of work to the reviewer.
-
-For Arabic localisation, we used one model to translate and a second to review. Software checked numbers, links and terminology. A subject expert made the final call on meaning.
-
-<picture>
-  <source media="(max-width: 620px)" srcset="assets/review-mobile.svg">
-  <img src="assets/review.svg" width="100%" alt="Illustrative translation check. The source allows 10 working days. The back-translation allows 10 days. The number matches, but the missing word changes the deadline.">
-</picture>
-
-I’d measure **time to an approved translation**, including corrections, and track errors in meaning that passed the automated checks.
-
-For a **Copilot Studio rollout**, my first step is to check whose permissions the agent uses, what it can read and what the logs retain. I’d pilot one workflow, name the person responsible for exceptions and agree which actions need human approval. The process owner and I can then compare turnaround, accuracy and escalations with the original workflow each week. If someone can retrieve a record they shouldn’t see, I’d stop the rollout until access is fixed and retested.
+At Liberate Global, I manage the technology budget and lead **40 people through six direct reports**. I oversee delivery across **100+ client projects a year** in enterprise AI and digital learning. I work with project managers from kickoff to release and stay involved in architecture, coding and code reviews.
 
 ## Code you can inspect
 
-- **[Monitoring AI services](https://github.com/shastripranav/service-monitoring-dashboards/blob/main/src/ai_monitor/agent_metrics.py#L35-L65)** · An assistant can return a generic reply without raising an error. My Prometheus code counts fallbacks separately so an operator can spot the difference.
-- **[Ranking recommendations](https://github.com/shastripranav/adaptive-learning-engine/blob/main/backend/src/engine/hybrid.py)** · This example uses synthetic data to show how learner activity and course content each contribute to a recommendation.
+- **[Monitoring AI services](https://github.com/shastripranav/service-monitoring-dashboards/blob/main/src/ai_monitor/agent_metrics.py#L35-L65)** · I track fallback replies separately from errors. A service can return a successful response while giving the user an unhelpful answer.
+- **[Ranking recommendations](https://github.com/shastripranav/adaptive-learning-engine/blob/main/backend/src/engine/hybrid.py#L92-L107)** · My Python example combines activity and content signals. Inspect the two scores behind each recommendation using synthetic data.
 
 <details>
-<summary><strong>More on architecture, voice and 3D</strong></summary>
+<summary>Run the test suites locally</summary>
 
-I’ve used Azure OpenAI and Amazon Bedrock to prototype before deciding where to host a workload. Data residency, expected demand and who will operate the service all influence that decision.
-
-In a browser-based 3D prototype, a learner can interrupt a virtual patient and ask another question. The system selects from prepared answers so the facts of the case stay consistent as the conversation changes.
+With development dependencies installed, run <code>pytest -v</code> from the monitoring repository root or <code>pytest tests/ -v</code> from the recommendation engine’s <code>backend</code> directory. Setup instructions are in the <a href="https://github.com/shastripranav/service-monitoring-dashboards#development">monitoring guide</a> and <a href="https://github.com/shastripranav/adaptive-learning-engine#quick-start">recommendation guide</a>.
 
 </details>
 
-<details>
-<summary><strong>Career progression</strong></summary>
+## Selected work
 
-I started in computer science education in 2011 and moved into consulting on data science, machine learning and blockchain projects. At mthree, I progressed from Course Lead to Senior Director of Global Products between 2021 and 2024. I joined Liberate Global as VP of Technology in 2025.
+<p><a href="https://shastripranav.github.io/translation.html"><img width="32%" src="assets/documents.svg" alt="Multilingual document delivery"></a>&nbsp;<a href="https://shastripranav.github.io/quoting.html"><img width="32%" src="assets/controls.svg" alt="Commercial quoting controls"></a>&nbsp;<a href="https://shastripranav.github.io/campaign.html"><img width="32%" src="assets/ranking.svg" alt="Campaign response analysis"></a></p>
 
-</details>
+**[Multilingual delivery](https://shastripranav.github.io/translation.html)** · My team checked a 59-page proposal, then tested new PDFs in nine languages. All nine produced editable translations. None reproduced the layout automatically, so we recommended keeping that feature in development.
 
-## Writing and conversations
+**[Commercial quoting](https://shastripranav.github.io/quoting.html)** · I led an internal pilot where sellers could search similar proposals. Discount exceptions required approval. We verified data recovery across 21 tables after a restore.
 
-- [The questions boards ask about AI governance](https://www.linkedin.com/posts/shastripranav_enterpriseai-digitaltransformation-datagovernance-activity-7452929255790927872-rZDW) · Identity, access and where enterprise data goes.
-- [Balancing AI and Human Insight: A New Era of Learning](https://brandonhall.com/podcast/excellence-at-work-episode-313-balancing-ai-and-human-insight-a-new-era-of-learning/) · My conversation with Michael Rochelle on Brandon Hall Group’s *Excellence at Work*, episode 313.
+**[Campaign targeting](https://shastripranav.github.io/campaign.html#explore)** · Call duration is unknown when choosing whom to call. Explore a ranking using only prior campaign outcomes and see how tied scores affect the shortlist.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/shastripranav/)
+## Leadership and engineering
+
+<picture>
+  <source media="(max-width: 620px)" srcset="assets/technology-mobile.svg">
+  <img src="assets/technology.svg" width="100%" alt="AI systems with Copilot Studio, LangChain and MCP. Data science with Python, R and SQL. Application development with React, Node.js and TypeScript. Infrastructure with AWS, Azure and GitHub Actions.">
+</picture>
+
+**AI governance.** Before widening access, I check whose identity an agent uses, which records it can read and what its logs retain. I want a named reviewer who can inspect the evidence and decline a consequential action.
+
+**Cloud economics.** I led the move to self-hosted models on AWS and Azure for selected workloads. Model API spending fell by **30%**. The full cost comparison also includes capacity, maintenance and support. [Try a hosting cost comparison](https://shastripranav.github.io/#hosting).
+
+**Global teams.** At mthree, I progressed to Senior Director of Global Products and led the setup of the Global Innovation & AI Center of Excellence and its governance board. During the ownership transition, I retained **over 80% of a 40-person global team**.
+
+**Voice and 3D.** Our patient simulation lets a reviewer connect feedback to individual exchanges and compare attempts. [Explore a sample exchange](https://shastripranav.github.io/#voice).
+
+[Career since 2011](https://shastripranav.github.io/#experience) · [AI governance and privacy on LinkedIn](https://www.linkedin.com/posts/shastripranav_enterpriseai-digitaltransformation-datagovernance-activity-7452929255790927872-rZDW) · [My conversation with Michael Rochelle on *Excellence at Work*](https://brandonhall.com/podcast/excellence-at-work-episode-313-balancing-ai-and-human-insight-a-new-era-of-learning/)
